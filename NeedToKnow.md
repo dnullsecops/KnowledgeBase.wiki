@@ -4,5 +4,5 @@
 * virtualenv
 * ssh
 * gpg
-* crypt-save flashdrive
+* crypt-safe flashdrive volume
 * crypt-private keys storage
