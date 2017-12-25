@@ -14,8 +14,9 @@ Vagrantfile - це однойменний файл, що містить інст
 
 ### Встановлення
 
-dnf install vagrant
-dnf install virtualbox ([here](https://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/))
+`dnf install vagrant`
+
+`dnf install virtualbox` ([here](https://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/))
 
 ### Використання
 
